@@ -1,7 +1,7 @@
 # Dermi Dilemmas Wiki
 
 ## :mag_right: Project
-- [Overview](#project-overview)
+- [Overview](#Project-Overview#project-overview)
 - [Team](#team-information)
 - [Milestones](#milestones)
 
